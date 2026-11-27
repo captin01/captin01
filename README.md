@@ -67,7 +67,6 @@ End-to-end BI solution tracking employee lifecycle, productivity metrics, and re
 
 ```python
 learning  = ["AWS Solutions Architecture", "Data Warehousing at scale", "Cloud-native ETL (Glue, Redshift)"]
-studying  = "BSc Business & Information Technology — Riara University (2024–present)"
 building  = ["Portfolio data projects", "AWS-based pipeline architecture"]
 open_to   = ["Data Engineer", "Data Analyst", "BI Developer"]
 ```
